@@ -1,6 +1,6 @@
 # agentslint
 
-AI コーディングエージェント設定ファイル(AGENTS.md / CLAUDE.md / .claude/ 一式)を CI で検証するリンター。TypeScript / Node 20+ / ESM。
+AI コーディングエージェント設定ファイル(AGENTS.md / CLAUDE.md / .claude/ 一式)を CI で検証するリンター。TypeScript / Node 24+ / ESM。
 
 ## コマンド
 
