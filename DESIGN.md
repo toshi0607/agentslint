@@ -101,7 +101,7 @@ action.yml         # Action は cli の薄いラッパ
 ```
 
 技術選定と理由:
-- **TypeScript / Node 20+ / ESM**。npm 配布と Action 同居が最短。
+- **TypeScript / Node 24+ / ESM**。npm 配布と Action 同居が最短。
 - 依存は最小限: `remark`(md AST。自前正規表現パースは AL001/AL008 の誤検知源になるので採らない)、`yaml`(frontmatter)。CLI フレームワークは使わない(サブコマンドが増えたら再検討)。
 - トークン概算は tiktoken 系 wasm を入れず `CJK 文字数 + その他文字数/4` の近似で開始(閾値検知用途には十分。docs に近似である旨明記)。
 
